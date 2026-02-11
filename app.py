@@ -24,7 +24,7 @@ body { background-color: #0e1117; color: white; }
 # -----------------------------
 @st.cache_data
 def load_data():
-    df = pd.read_excel("sample_-_superstore.xls")
+    df = pd.read_excel("sample_-_superstore-2.xls")
     df["Order Date"] = pd.to_datetime(df["Order Date"])
     df["Year"] = df["Order Date"].dt.year
     return df
